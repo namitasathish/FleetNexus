@@ -1,0 +1,100 @@
+# ---------------------------------------------------------------
+# Documentation, paper drafts & review material (not code)
+# ---------------------------------------------------------------
+documentation/
+paper/
+rev/
+
+# ---------------------------------------------------------------
+# Datasets (regenerate with datasets/generate_datasets.py)
+# ---------------------------------------------------------------
+datasets/*
+!datasets/generate_datasets.py
+*.csv
+!results/**/*.csv
+
+# Office / document files anywhere in the repo
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.pdf
+*.xlsx
+*.xls
+
+# Office temporary lock files (e.g. ~$paper.docx)
+~$*
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage / type checking
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------
+# ML artifacts (saved models / checkpoints)
+# ---------------------------------------------------------------
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.ckpt
+mlruns/
+wandb/
+
+# ---------------------------------------------------------------
+# Secrets & local config
+# ---------------------------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+
+# ---------------------------------------------------------------
+# Editors / IDEs / tools
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.claude/
+
+# ---------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

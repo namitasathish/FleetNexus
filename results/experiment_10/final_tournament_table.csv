@@ -1,0 +1,5 @@
+Model,Accuracy,Macro F1,Weighted F1,ROC-AUC,At-Risk Recall (Class 2),At-Risk Precision (Class 2),At-Risk F1 (Class 2),Rank
+mlp,0.8667,0.8586,0.8656,0.9397,0.7778,0.875,0.8235,1
+logistic_regression,0.84,0.8299,0.8389,0.9267,0.6944,0.8929,0.7812,2
+random_forest,0.8333,0.8195,0.831,0.9092,0.6389,0.92,0.7541,3
+xgboost,0.8133,0.7975,0.811,0.9111,0.6111,0.88,0.7213,4

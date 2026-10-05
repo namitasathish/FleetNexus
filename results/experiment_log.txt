@@ -1,0 +1,490 @@
+2026-07-24 11:30:30 | INFO    | root | Global random seed set to 42
+2026-07-24 11:30:30 | INFO    | root | ======================================================================
+2026-07-24 11:30:30 | INFO    | root | FLEET NEXUS — Intelligent Compliance Risk Prediction
+2026-07-24 11:30:30 | INFO    | root | Experimentation Pipeline
+2026-07-24 11:30:30 | INFO    | root | ======================================================================
+2026-07-24 11:30:30 | INFO    | root | Experiments to run: [1, 2, 3, 4, 5]
+2026-07-24 11:30:30 | INFO    | root | Results directory: /Users/namita/College/SEM7/nosql/project/results
+2026-07-24 11:30:30 | INFO    | root | 
+2026-07-24 11:30:30 | INFO    | root | 
+2026-07-24 11:30:30 | INFO    | src.experiments.exp1_baseline | ======================================================================
+2026-07-24 11:30:30 | INFO    | src.experiments.exp1_baseline | EXPERIMENT 1 — Baseline Model Comparison
+2026-07-24 11:30:30 | INFO    | src.experiments.exp1_baseline | ======================================================================
+2026-07-24 11:30:30 | INFO    | src.data.loader | Loading training split from /Users/namita/College/SEM7/nosql/project/datasets/train_split.csv
+2026-07-24 11:30:30 | INFO    | src.data.loader |   Loaded 700 rows × 16 columns
+2026-07-24 11:30:30 | INFO    | src.data.loader | Loading validation split from /Users/namita/College/SEM7/nosql/project/datasets/val_split.csv
+2026-07-24 11:30:30 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:30:30 | INFO    | src.data.loader | Loading test split from /Users/namita/College/SEM7/nosql/project/datasets/test_split.csv
+2026-07-24 11:30:30 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:30:30 | INFO    | src.data.loader |   Split sizes — train: 700, val: 150, test: 150
+2026-07-24 11:30:30 | INFO    | src.experiments.exp1_baseline | Data loaded — train: 700, val: 150, test: 150
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.75, 22.53] — 70 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [1.99, 41.00] — 11 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 47 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 10 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 13 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 14 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 7 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.75, 22.53] — 70 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [1.99, 41.00] — 11 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 47 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 10 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 13 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 14 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 7 values affected
+2026-07-24 11:30:30 | INFO    | src.data.preprocessing |   StandardScaler fitted on training set (12 features, 700 samples)
+2026-07-24 11:30:30 | INFO    | src.experiments.exp1_baseline | 
+--- Logistic Regression ---
+2026-07-24 11:30:31 | INFO    | src.models.logistic_regression |   Logistic Regression best params: {'C': 1}  (CV F1=0.8360)
+2026-07-24 11:30:31 | INFO    | src.evaluation.metrics |   5-fold CV f1_weighted: 0.8360 ± 0.0301
+2026-07-24 11:30:31 | INFO    | src.visualization.plots |   Saved confusion matrix (Logistic Regression) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/confusion_matrix_logistic_regression.png
+2026-07-24 11:30:31 | INFO    | src.visualization.plots |   Saved ROC curves (Logistic Regression) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/roc_curves_logistic_regression.png
+2026-07-24 11:30:31 | INFO    | src.visualization.plots |   Saved PR curves (Logistic Regression) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/precision_recall_logistic_regression.png
+2026-07-24 11:30:31 | INFO    | src.experiments.exp1_baseline |   LR classification report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8871    0.8871    0.8871        62
+Moderate Risk (1)     0.7667    0.8846    0.8214        52
+    High Risk (2)     0.8929    0.6944    0.7812        36
+
+         accuracy                         0.8400       150
+        macro avg     0.8489    0.8221    0.8299       150
+     weighted avg     0.8467    0.8400    0.8389       150
+
+2026-07-24 11:30:31 | INFO    | src.experiments.exp1_baseline | 
+--- Random Forest ---
+2026-07-24 11:30:33 | INFO    | src.models.random_forest |   Random Forest best params: {'max_depth': None, 'n_estimators': 100}  (CV F1=0.8570)
+2026-07-24 11:30:33 | INFO    | src.evaluation.metrics |   5-fold CV f1_weighted: 0.8570 ± 0.0256
+2026-07-24 11:30:33 | INFO    | src.visualization.plots |   Saved confusion matrix (Random Forest) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/confusion_matrix_random_forest.png
+2026-07-24 11:30:34 | INFO    | src.visualization.plots |   Saved ROC curves (Random Forest) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/roc_curves_random_forest.png
+2026-07-24 11:30:34 | INFO    | src.visualization.plots |   Saved PR curves (Random Forest) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/precision_recall_random_forest.png
+2026-07-24 11:30:34 | INFO    | src.experiments.exp1_baseline |   RF classification report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8871    0.8871    0.8871        62
+Moderate Risk (1)     0.7460    0.9038    0.8174        52
+    High Risk (2)     0.9200    0.6389    0.7541        36
+
+         accuracy                         0.8333       150
+        macro avg     0.8510    0.8099    0.8195       150
+     weighted avg     0.8461    0.8333    0.8310       150
+
+2026-07-24 11:30:34 | INFO    | src.experiments.exp1_baseline | 
+--- XGBoost ---
+2026-07-24 11:30:36 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.1, 'max_depth': 5, 'n_estimators': 100}  (CV F1=0.8513)
+2026-07-24 11:30:37 | INFO    | src.evaluation.metrics |   5-fold CV f1_weighted: 0.8513 ± 0.0315
+2026-07-24 11:30:37 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/confusion_matrix_xgboost.png
+2026-07-24 11:30:37 | INFO    | src.visualization.plots |   Saved ROC curves (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/roc_curves_xgboost.png
+2026-07-24 11:30:37 | INFO    | src.visualization.plots |   Saved PR curves (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/precision_recall_xgboost.png
+2026-07-24 11:30:37 | INFO    | src.experiments.exp1_baseline |   XGBoost classification report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8852    0.8710    0.8780        62
+Moderate Risk (1)     0.7188    0.8846    0.7931        52
+    High Risk (2)     0.8800    0.6111    0.7213        36
+
+         accuracy                         0.8133       150
+        macro avg     0.8280    0.7889    0.7975       150
+     weighted avg     0.8263    0.8133    0.8110       150
+
+2026-07-24 11:30:37 | INFO    | src.experiments.exp1_baseline | 
+--- MLP Neural Network ---
+2026-07-24 11:30:37 | INFO    | src.models.mlp_neural_network |   MLP architecture built: 12 → [64, 32] → 3
+2026-07-24 11:30:39 | INFO    | src.models.mlp_neural_network |   MLP training complete — 82 epochs, best val_loss at epoch ~72
+2026-07-24 11:30:39 | INFO    | src.visualization.plots |   Saved confusion matrix (MLP Neural Network) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/confusion_matrix_mlp.png
+2026-07-24 11:30:39 | INFO    | src.visualization.plots |   Saved ROC curves (MLP Neural Network) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/roc_curves_mlp.png
+2026-07-24 11:30:39 | INFO    | src.visualization.plots |   Saved PR curves (MLP Neural Network) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/precision_recall_mlp.png
+2026-07-24 11:30:39 | INFO    | src.experiments.exp1_baseline |   MLP classification report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8788    0.9355    0.9062        62
+Moderate Risk (1)     0.8462    0.8462    0.8462        52
+    High Risk (2)     0.8750    0.7778    0.8235        36
+
+         accuracy                         0.8667       150
+        macro avg     0.8666    0.8531    0.8586       150
+     weighted avg     0.8666    0.8667    0.8656       150
+
+2026-07-24 11:30:40 | INFO    | src.visualization.plots |   Saved ROC curves (all models) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/roc_curves_all_models.png
+2026-07-24 11:30:40 | INFO    | src.visualization.plots |   Saved PR curves (all models) → /Users/namita/College/SEM7/nosql/project/results/experiment_1/precision_recall_all_models.png
+2026-07-24 11:30:40 | INFO    | src.visualization.plots |   Saved MLP training curves → /Users/namita/College/SEM7/nosql/project/results/training_curves_mlp.png
+2026-07-24 11:30:40 | INFO    | src.experiments.exp1_baseline | 
+Model comparison table:
+                     accuracy  precision_class_0  precision_class_1  precision_class_2  recall_class_0  recall_class_1  recall_class_2  f1_class_0  f1_class_1  f1_class_2  f1_macro  f1_weighted  precision_macro  precision_weighted  recall_macro  recall_weighted  roc_auc_ovr  roc_auc_macro
+Model                                                                                                                                                                                                                                                                                            
+logistic_regression    0.8400             0.8871             0.7667             0.8929          0.8871          0.8846          0.6944      0.8871      0.8214      0.7812    0.8299       0.8389           0.8489              0.8467        0.8221           0.8400       0.9267         0.9220
+random_forest          0.8333             0.8871             0.7460             0.9200          0.8871          0.9038          0.6389      0.8871      0.8174      0.7541    0.8195       0.8310           0.8510              0.8461        0.8099           0.8333       0.9092         0.9031
+xgboost                0.8133             0.8852             0.7188             0.8800          0.8710          0.8846          0.6111      0.8780      0.7931      0.7213    0.7975       0.8110           0.8280              0.8263        0.7889           0.8133       0.9111         0.9067
+mlp                    0.8667             0.8788             0.8462             0.8750          0.9355          0.8462          0.7778      0.9062      0.8462      0.8235    0.8586       0.8656           0.8666              0.8666        0.8531           0.8667       0.9397         0.9390
+2026-07-24 11:30:40 | INFO    | src.visualization.plots |   Saved model comparison → /Users/namita/College/SEM7/nosql/project/results/experiment_1/model_comparison_bar_chart.png
+2026-07-24 11:30:40 | INFO    | src.experiments.exp1_baseline | 
+Cross-validation scores:
+                     cv_f1_mean  cv_f1_std
+Model                                     
+logistic_regression    0.836042   0.030090
+random_forest          0.856990   0.025589
+xgboost                0.851323   0.031506
+mlp                    0.865564   0.000000
+2026-07-24 11:30:40 | INFO    | src.experiments.exp1_baseline | 
+Experiment 1 complete. Results saved to /Users/namita/College/SEM7/nosql/project/results/experiment_1
+2026-07-24 11:30:40 | INFO    | root | ✓ Experiment 1 completed in 10.4 seconds
+2026-07-24 11:30:40 | INFO    | root | 
+2026-07-24 11:30:40 | INFO    | src.experiments.exp2_vri_ablation | ======================================================================
+2026-07-24 11:30:40 | INFO    | src.experiments.exp2_vri_ablation | EXPERIMENT 2 — With VRI vs Without VRI
+2026-07-24 11:30:40 | INFO    | src.experiments.exp2_vri_ablation | ======================================================================
+2026-07-24 11:30:40 | INFO    | src.experiments.exp2_vri_ablation | 
+--- Condition A: With VRI (12 features) ---
+2026-07-24 11:30:40 | INFO    | src.data.loader | Loading training split from /Users/namita/College/SEM7/nosql/project/datasets/train_split.csv
+2026-07-24 11:30:40 | INFO    | src.data.loader |   Loaded 700 rows × 16 columns
+2026-07-24 11:30:40 | INFO    | src.data.loader | Loading validation split from /Users/namita/College/SEM7/nosql/project/datasets/val_split.csv
+2026-07-24 11:30:40 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:30:40 | INFO    | src.data.loader | Loading test split from /Users/namita/College/SEM7/nosql/project/datasets/test_split.csv
+2026-07-24 11:30:40 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:30:40 | INFO    | src.data.loader |   Split sizes — train: 700, val: 150, test: 150
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.75, 22.53] — 70 values affected
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [1.99, 41.00] — 11 values affected
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 47 values affected
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 10 values affected
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 13 values affected
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 14 values affected
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:40 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 7 values affected
+2026-07-24 11:30:43 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.1, 'max_depth': 5, 'n_estimators': 100}  (CV F1=0.8513)
+2026-07-24 11:30:43 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_2/confusion_matrix_with_vri.png
+2026-07-24 11:30:43 | INFO    | src.visualization.plots |   Saved ROC curves (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_2/roc_curves_with_vri.png
+2026-07-24 11:30:43 | INFO    | src.experiments.exp2_vri_ablation |   With VRI report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8852    0.8710    0.8780        62
+Moderate Risk (1)     0.7188    0.8846    0.7931        52
+    High Risk (2)     0.8800    0.6111    0.7213        36
+
+         accuracy                         0.8133       150
+        macro avg     0.8280    0.7889    0.7975       150
+     weighted avg     0.8263    0.8133    0.8110       150
+
+2026-07-24 11:30:43 | INFO    | src.experiments.exp2_vri_ablation | 
+--- Condition B: Without VRI (11 features) ---
+2026-07-24 11:30:43 | INFO    | src.data.loader | Loading training split from /Users/namita/College/SEM7/nosql/project/datasets/train_split.csv
+2026-07-24 11:30:43 | INFO    | src.data.loader |   Loaded 700 rows × 16 columns
+2026-07-24 11:30:43 | INFO    | src.data.loader | Loading validation split from /Users/namita/College/SEM7/nosql/project/datasets/val_split.csv
+2026-07-24 11:30:43 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:30:43 | INFO    | src.data.loader | Loading test split from /Users/namita/College/SEM7/nosql/project/datasets/test_split.csv
+2026-07-24 11:30:43 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:30:43 | INFO    | src.data.loader |   Split sizes — train: 700, val: 150, test: 150
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.75, 22.53] — 70 values affected
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [1.99, 41.00] — 11 values affected
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 47 values affected
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 10 values affected
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 13 values affected
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 14 values affected
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:43 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 7 values affected
+2026-07-24 11:30:47 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.01, 'max_depth': 5, 'n_estimators': 500}  (CV F1=0.8376)
+2026-07-24 11:30:47 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_2/confusion_matrix_without_vri.png
+2026-07-24 11:30:47 | INFO    | src.visualization.plots |   Saved ROC curves (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_2/roc_curves_without_vri.png
+2026-07-24 11:30:47 | INFO    | src.experiments.exp2_vri_ablation |   Without VRI report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8689    0.8548    0.8618        62
+Moderate Risk (1)     0.7031    0.8654    0.7759        52
+    High Risk (2)     0.8800    0.6111    0.7213        36
+
+         accuracy                         0.8000       150
+        macro avg     0.8173    0.7771    0.7863       150
+     weighted avg     0.8141    0.8000    0.7983       150
+
+2026-07-24 11:30:47 | INFO    | src.experiments.exp2_vri_ablation | 
+--- VRI Ablation Results ---
+2026-07-24 11:30:47 | INFO    | src.experiments.exp2_vri_ablation |   F1 improvement from VRI: +0.0127  (79.83% → 81.10%)
+2026-07-24 11:30:47 | INFO    | src.experiments.exp2_vri_ablation |   AUC improvement from VRI: +0.0075  (90.36% → 91.11%)
+2026-07-24 11:30:47 | INFO    | src.visualization.plots |   Saved VRI ablation comparison → /Users/namita/College/SEM7/nosql/project/results/experiment_2/vri_ablation_comparison.png
+2026-07-24 11:30:47 | INFO    | src.experiments.exp2_vri_ablation | 
+Experiment 2 complete. Results saved to /Users/namita/College/SEM7/nosql/project/results/experiment_2
+2026-07-24 11:30:47 | INFO    | root | ✓ Experiment 2 completed in 7.1 seconds
+2026-07-24 11:30:47 | INFO    | root | 
+2026-07-24 11:30:47 | INFO    | src.experiments.exp3_window | ======================================================================
+2026-07-24 11:30:47 | INFO    | src.experiments.exp3_window | EXPERIMENT 3 — Prediction Window Sensitivity
+2026-07-24 11:30:47 | INFO    | src.experiments.exp3_window | ======================================================================
+2026-07-24 11:30:47 | INFO    | src.experiments.exp3_window | 
+--- 7-day prediction window ---
+2026-07-24 11:30:47 | INFO    | src.data.loader | Loading 7-day window dataset from /Users/namita/College/SEM7/nosql/project/datasets/vendors_master_7d.csv
+2026-07-24 11:30:47 | INFO    | src.data.loader |   Loaded 1000 rows × 17 columns
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-19.79, 22.81] — 70 values affected
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 40.00] — 12 values affected
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.90, 22.00] — 68 values affected
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-19.79, 22.80] — 18 values affected
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 40.00] — 3 values affected
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.99, 22.00] — 18 values affected
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-19.79, 22.80] — 7 values affected
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 40.00] — 2 values affected
+2026-07-24 11:30:47 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.99, 22.00] — 19 values affected
+2026-07-24 11:30:52 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.01, 'max_depth': 7, 'n_estimators': 500}  (CV F1=0.8501)
+2026-07-24 11:30:52 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_3/confusion_matrix_7d.png
+2026-07-24 11:30:52 | INFO    | src.visualization.plots |   Saved ROC curves (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_3/roc_curves_7d.png
+2026-07-24 11:30:52 | INFO    | src.experiments.exp3_window |   7-day window: Accuracy=0.8609, F1_weighted=0.8605, ROC-AUC=0.9240
+2026-07-24 11:30:52 | INFO    | src.experiments.exp3_window |   Classification report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.9333    0.9492    0.9412        59
+Moderate Risk (1)     0.8333    0.8163    0.8247        49
+    High Risk (2)     0.7907    0.7907    0.7907        43
+
+         accuracy                         0.8609       151
+        macro avg     0.8525    0.8521    0.8522       151
+     weighted avg     0.8603    0.8609    0.8605       151
+
+2026-07-24 11:30:52 | INFO    | src.experiments.exp3_window | 
+--- 15-day prediction window ---
+2026-07-24 11:30:52 | INFO    | src.data.loader | Loading 15-day window dataset from /Users/namita/College/SEM7/nosql/project/datasets/vendors_master_15d.csv
+2026-07-24 11:30:52 | INFO    | src.data.loader |   Loaded 1000 rows × 17 columns
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-19.68, 22.80] — 70 values affected
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 40.00] — 11 values affected
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 22.00] — 51 values affected
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-19.67, 22.79] — 12 values affected
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 40.00] — 2 values affected
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 22.00] — 16 values affected
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-19.67, 22.79] — 16 values affected
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 40.00] — 4 values affected
+2026-07-24 11:30:52 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 22.00] — 18 values affected
+2026-07-24 11:30:55 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}  (CV F1=0.8476)
+2026-07-24 11:30:55 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_3/confusion_matrix_15d.png
+2026-07-24 11:30:55 | INFO    | src.visualization.plots |   Saved ROC curves (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_3/roc_curves_15d.png
+2026-07-24 11:30:55 | INFO    | src.experiments.exp3_window |   15-day window: Accuracy=0.8940, F1_weighted=0.8925, ROC-AUC=0.9594
+2026-07-24 11:30:55 | INFO    | src.experiments.exp3_window |   Classification report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.9153    0.9643    0.9391        56
+Moderate Risk (1)     0.9000    0.7826    0.8372        46
+    High Risk (2)     0.8654    0.9184    0.8911        49
+
+         accuracy                         0.8940       151
+        macro avg     0.8935    0.8884    0.8891       151
+     weighted avg     0.8944    0.8940    0.8925       151
+
+2026-07-24 11:30:55 | INFO    | src.experiments.exp3_window | 
+--- 30-day prediction window ---
+2026-07-24 11:30:55 | INFO    | src.data.loader | Loading 30-day window dataset from /Users/namita/College/SEM7/nosql/project/datasets/vendors_master_30d.csv
+2026-07-24 11:30:55 | INFO    | src.data.loader |   Loaded 1000 rows × 17 columns
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.75, 22.54] — 70 values affected
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 11 values affected
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 22.00] — 53 values affected
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 12 values affected
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 22.00] — 20 values affected
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 12 values affected
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:55 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 22.00] — 12 values affected
+2026-07-24 11:30:58 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.05, 'max_depth': 5, 'n_estimators': 100}  (CV F1=0.8555)
+2026-07-24 11:30:58 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_3/confusion_matrix_30d.png
+2026-07-24 11:30:58 | INFO    | src.visualization.plots |   Saved ROC curves (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_3/roc_curves_30d.png
+2026-07-24 11:30:58 | INFO    | src.experiments.exp3_window |   30-day window: Accuracy=0.8742, F1_weighted=0.8732, ROC-AUC=0.9243
+2026-07-24 11:30:58 | INFO    | src.experiments.exp3_window |   Classification report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8772    0.9434    0.9091        53
+Moderate Risk (1)     0.8548    0.8689    0.8618        61
+    High Risk (2)     0.9062    0.7838    0.8406        37
+
+         accuracy                         0.8742       151
+        macro avg     0.8794    0.8653    0.8705       151
+     weighted avg     0.8753    0.8742    0.8732       151
+
+2026-07-24 11:30:58 | INFO    | src.visualization.plots |   Saved window sensitivity → /Users/namita/College/SEM7/nosql/project/results/experiment_3/window_sensitivity_chart.png
+2026-07-24 11:30:58 | INFO    | src.experiments.exp3_window | 
+Window sensitivity summary:
+2026-07-24 11:30:58 | INFO    | src.experiments.exp3_window |    7-day: F1=0.8605, AUC=0.9240
+2026-07-24 11:30:58 | INFO    | src.experiments.exp3_window |   15-day: F1=0.8925, AUC=0.9594
+2026-07-24 11:30:58 | INFO    | src.experiments.exp3_window |   30-day: F1=0.8732, AUC=0.9243
+2026-07-24 11:30:58 | INFO    | src.experiments.exp3_window | 
+Experiment 3 complete. Results saved to /Users/namita/College/SEM7/nosql/project/results/experiment_3
+2026-07-24 11:30:58 | INFO    | root | ✓ Experiment 3 completed in 11.0 seconds
+2026-07-24 11:30:58 | INFO    | root | 
+2026-07-24 11:30:58 | INFO    | src.experiments.exp4_feature_importance | ======================================================================
+2026-07-24 11:30:58 | INFO    | src.experiments.exp4_feature_importance | EXPERIMENT 4 — Feature Importance Analysis
+2026-07-24 11:30:58 | INFO    | src.experiments.exp4_feature_importance | ======================================================================
+2026-07-24 11:30:58 | INFO    | src.data.loader | Loading training split from /Users/namita/College/SEM7/nosql/project/datasets/train_split.csv
+2026-07-24 11:30:58 | INFO    | src.data.loader |   Loaded 700 rows × 16 columns
+2026-07-24 11:30:58 | INFO    | src.data.loader | Loading validation split from /Users/namita/College/SEM7/nosql/project/datasets/val_split.csv
+2026-07-24 11:30:58 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:30:58 | INFO    | src.data.loader | Loading test split from /Users/namita/College/SEM7/nosql/project/datasets/test_split.csv
+2026-07-24 11:30:58 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:30:58 | INFO    | src.data.loader |   Split sizes — train: 700, val: 150, test: 150
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.75, 22.53] — 70 values affected
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [1.99, 41.00] — 11 values affected
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 47 values affected
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 10 values affected
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 13 values affected
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 14 values affected
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:30:58 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 7 values affected
+2026-07-24 11:30:58 | INFO    | src.experiments.exp4_feature_importance | 
+--- Training Random Forest ---
+2026-07-24 11:31:00 | INFO    | src.models.random_forest |   Random Forest best params: {'max_depth': None, 'n_estimators': 100}  (CV F1=0.8570)
+2026-07-24 11:31:00 | INFO    | src.experiments.exp4_feature_importance | 
+--- Training XGBoost ---
+2026-07-24 11:31:03 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.1, 'max_depth': 5, 'n_estimators': 100}  (CV F1=0.8513)
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance | 
+--- Extracting Feature Importances ---
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |   Random Forest importances:
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      1. vri_score                           0.2485
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      2. days_to_nearest_expiry              0.1876
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      3. avg_days_late_on_renewal            0.0963
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      4. empty_return_rate                   0.0907
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      5. driver_license_compliance_rate      0.0764
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      6. trips_completed_last_30d            0.0689
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      7. unavailable_truck_ratio             0.0607
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      8. activity_log_entries_7d             0.0413
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      9. vendor_age_days                     0.0382
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |     10. active_driver_count                 0.0329
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |     11. docs_expiring_in_30_days            0.0319
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |     12. historically_expired_count          0.0265
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |   XGBoost importances:
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      1. vri_score                           0.3030
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      2. days_to_nearest_expiry              0.1309
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      3. driver_license_compliance_rate      0.0736
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      4. trips_completed_last_30d            0.0640
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      5. empty_return_rate                   0.0623
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      6. docs_expiring_in_30_days            0.0585
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      7. avg_days_late_on_renewal            0.0575
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      8. historically_expired_count          0.0554
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |      9. unavailable_truck_ratio             0.0541
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |     10. active_driver_count                 0.0484
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |     11. activity_log_entries_7d             0.0473
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance |     12. vendor_age_days                     0.0451
+2026-07-24 11:31:03 | INFO    | src.visualization.plots |   Saved feature importance (Random Forest) → /Users/namita/College/SEM7/nosql/project/results/experiment_4/feature_importance_random_forest.png
+2026-07-24 11:31:03 | INFO    | src.visualization.plots |   Saved feature importance (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_4/feature_importance_xgboost.png
+2026-07-24 11:31:03 | INFO    | src.experiments.exp4_feature_importance | 
+--- Feature Correlation Analysis ---
+2026-07-24 11:31:04 | INFO    | src.visualization.plots |   Saved correlation heatmap → /Users/namita/College/SEM7/nosql/project/results/experiment_4/feature_correlation_heatmap.png
+2026-07-24 11:31:04 | INFO    | src.experiments.exp4_feature_importance | 
+Feature importance rankings:
+2026-07-24 11:31:04 | INFO    | src.experiments.exp4_feature_importance | 
+                       feature  rf_importance  xgb_importance  rf_rank  xgb_rank
+                     vri_score       0.248533        0.303006        1         1
+        days_to_nearest_expiry       0.187602        0.130917        2         2
+      avg_days_late_on_renewal       0.096346        0.057549        3         7
+             empty_return_rate       0.090714        0.062253        4         5
+driver_license_compliance_rate       0.076405        0.073613        5         3
+      trips_completed_last_30d       0.068918        0.063965        6         4
+       unavailable_truck_ratio       0.060656        0.054102        7         9
+       activity_log_entries_7d       0.041327        0.047260        8        11
+               vendor_age_days       0.038239        0.045074        9        12
+           active_driver_count       0.032918        0.048384       10        10
+      docs_expiring_in_30_days       0.031853        0.058451       11         6
+    historically_expired_count       0.026488        0.055426       12         8
+2026-07-24 11:31:04 | INFO    | src.experiments.exp4_feature_importance | 
+  Top 3 RF:  ['vri_score', 'days_to_nearest_expiry', 'avg_days_late_on_renewal']
+2026-07-24 11:31:04 | INFO    | src.experiments.exp4_feature_importance |   Top 3 XGB: ['vri_score', 'days_to_nearest_expiry', 'driver_license_compliance_rate']
+2026-07-24 11:31:04 | INFO    | src.experiments.exp4_feature_importance |   VRI in top 3: YES ✓
+2026-07-24 11:31:04 | INFO    | src.experiments.exp4_feature_importance |   avg_days_late in top 3: YES ✓
+2026-07-24 11:31:04 | INFO    | src.experiments.exp4_feature_importance | 
+Experiment 4 complete. Results saved to /Users/namita/College/SEM7/nosql/project/results/experiment_4
+2026-07-24 11:31:04 | INFO    | root | ✓ Experiment 4 completed in 5.5 seconds
+2026-07-24 11:31:04 | INFO    | root | 
+2026-07-24 11:31:04 | INFO    | src.experiments.exp5_imbalance | ======================================================================
+2026-07-24 11:31:04 | INFO    | src.experiments.exp5_imbalance | EXPERIMENT 5 — Class Imbalance Handling
+2026-07-24 11:31:04 | INFO    | src.experiments.exp5_imbalance | ======================================================================
+2026-07-24 11:31:04 | INFO    | src.data.loader | Loading training split from /Users/namita/College/SEM7/nosql/project/datasets/train_split.csv
+2026-07-24 11:31:04 | INFO    | src.data.loader |   Loaded 700 rows × 16 columns
+2026-07-24 11:31:04 | INFO    | src.data.loader | Loading validation split from /Users/namita/College/SEM7/nosql/project/datasets/val_split.csv
+2026-07-24 11:31:04 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:31:04 | INFO    | src.data.loader | Loading test split from /Users/namita/College/SEM7/nosql/project/datasets/test_split.csv
+2026-07-24 11:31:04 | INFO    | src.data.loader |   Loaded 150 rows × 16 columns
+2026-07-24 11:31:04 | INFO    | src.data.loader |   Split sizes — train: 700, val: 150, test: 150
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.75, 22.53] — 70 values affected
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [1.99, 41.00] — 11 values affected
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 47 values affected
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 10 values affected
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 13 values affected
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'avg_days_late_on_renewal' at [-20.74, 22.53] — 14 values affected
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'trips_completed_last_30d' at [2.00, 41.00] — 1 values affected
+2026-07-24 11:31:04 | INFO    | src.data.preprocessing |   Clipped 'activity_log_entries_7d' at [2.00, 23.00] — 7 values affected
+2026-07-24 11:31:04 | INFO    | src.experiments.exp5_imbalance | 
+--- Condition A: No Imbalance Handling ---
+2026-07-24 11:31:04 | INFO    | src.experiments.exp5_imbalance |   Class distribution: {0: np.int64(288), 1: np.int64(241), 2: np.int64(171)}
+2026-07-24 11:31:07 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.1, 'max_depth': 5, 'n_estimators': 100}  (CV F1=0.8513)
+2026-07-24 11:31:07 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_5/confusion_matrix_no_handling.png
+2026-07-24 11:31:07 | INFO    | src.experiments.exp5_imbalance |   No handling report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8852    0.8710    0.8780        62
+Moderate Risk (1)     0.7188    0.8846    0.7931        52
+    High Risk (2)     0.8800    0.6111    0.7213        36
+
+         accuracy                         0.8133       150
+        macro avg     0.8280    0.7889    0.7975       150
+     weighted avg     0.8263    0.8133    0.8110       150
+
+2026-07-24 11:31:07 | INFO    | src.experiments.exp5_imbalance | 
+--- Condition B: SMOTE Oversampling ---
+2026-07-24 11:31:07 | INFO    | src.data.preprocessing |   Applying SMOTE — original class distribution: {0: np.int64(288), 1: np.int64(241), 2: np.int64(171)}
+2026-07-24 11:31:07 | INFO    | src.data.preprocessing |   SMOTE result — new class distribution: {2: np.int64(288), 0: np.int64(288), 1: np.int64(288)}
+2026-07-24 11:31:12 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.05, 'max_depth': 7, 'n_estimators': 500}  (CV F1=0.8693)
+2026-07-24 11:31:12 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_5/confusion_matrix_smote.png
+2026-07-24 11:31:12 | INFO    | src.experiments.exp5_imbalance |   SMOTE report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8814    0.8387    0.8595        62
+Moderate Risk (1)     0.7077    0.8846    0.7863        52
+    High Risk (2)     0.8846    0.6389    0.7419        36
+
+         accuracy                         0.8067       150
+        macro avg     0.8246    0.7874    0.7959       150
+     weighted avg     0.8219    0.8067    0.8059       150
+
+2026-07-24 11:31:12 | INFO    | src.experiments.exp5_imbalance | 
+--- Condition C: Class Weight Adjustment ---
+2026-07-24 11:31:12 | INFO    | src.data.preprocessing |   Computed balanced class weights: {np.int64(0): np.float64(0.8101851851851852), np.int64(1): np.float64(0.9681881051175657), np.int64(2): np.float64(1.364522417153996)}
+2026-07-24 11:31:12 | INFO    | src.experiments.exp5_imbalance |   Computed class weights: {np.int64(0): np.float64(0.8101851851851852), np.int64(1): np.float64(0.9681881051175657), np.int64(2): np.float64(1.364522417153996)}
+2026-07-24 11:31:15 | INFO    | src.models.xgboost_model |   XGBoost best params: {'learning_rate': 0.1, 'max_depth': 5, 'n_estimators': 100}  (CV F1=0.8519)
+2026-07-24 11:31:16 | INFO    | src.visualization.plots |   Saved confusion matrix (XGBoost) → /Users/namita/College/SEM7/nosql/project/results/experiment_5/confusion_matrix_class_weight.png
+2026-07-24 11:31:16 | INFO    | src.experiments.exp5_imbalance |   Class weight report:
+                   precision    recall  f1-score   support
+
+   No Failure (0)     0.8833    0.8548    0.8689        62
+Moderate Risk (1)     0.7302    0.8846    0.8000        52
+    High Risk (2)     0.8889    0.6667    0.7619        36
+
+         accuracy                         0.8200       150
+        macro avg     0.8341    0.8020    0.8103       150
+     weighted avg     0.8316    0.8200    0.8193       150
+
+2026-07-24 11:31:16 | INFO    | src.experiments.exp5_imbalance | 
+--- Imbalance Handling Comparison ---
+2026-07-24 11:31:16 | INFO    | src.experiments.exp5_imbalance |   no_handling      Recall(class 2)=0.6111  F1_weighted=0.8110  F1_macro=0.7975
+2026-07-24 11:31:16 | INFO    | src.experiments.exp5_imbalance |   smote            Recall(class 2)=0.6389  F1_weighted=0.8059  F1_macro=0.7959
+2026-07-24 11:31:16 | INFO    | src.experiments.exp5_imbalance |   class_weight     Recall(class 2)=0.6667  F1_weighted=0.8193  F1_macro=0.8103
+2026-07-24 11:31:16 | INFO    | src.experiments.exp5_imbalance | 
+Per-class metrics:
+                         condition class precision    recall        f1
+no_handling_class_0    no_handling     0  0.885246  0.870968  0.878049
+no_handling_class_1    no_handling     1   0.71875  0.884615  0.793103
+no_handling_class_2    no_handling     2      0.88  0.611111  0.721311
+smote_class_0                smote     0  0.881356   0.83871  0.859504
+smote_class_1                smote     1  0.707692  0.884615  0.786325
+smote_class_2                smote     2  0.884615  0.638889  0.741935
+class_weight_class_0  class_weight     0  0.883333  0.854839  0.868852
+class_weight_class_1  class_weight     1  0.730159  0.884615       0.8
+class_weight_class_2  class_weight     2  0.888889  0.666667  0.761905
+2026-07-24 11:31:16 | INFO    | src.visualization.plots |   Saved imbalance comparison → /Users/namita/College/SEM7/nosql/project/results/experiment_5/imbalance_comparison_chart.png
+2026-07-24 11:31:16 | INFO    | src.experiments.exp5_imbalance | 
+Experiment 5 complete. Results saved to /Users/namita/College/SEM7/nosql/project/results/experiment_5
+2026-07-24 11:31:16 | INFO    | root | ✓ Experiment 5 completed in 12.0 seconds
+2026-07-24 11:31:16 | INFO    | root | 
+2026-07-24 11:31:16 | INFO    | root | ======================================================================
+2026-07-24 11:31:16 | INFO    | root | ALL EXPERIMENTS COMPLETE
+2026-07-24 11:31:16 | INFO    | root | Total time: 46.0 seconds (0.8 minutes)
+2026-07-24 11:31:16 | INFO    | root | ======================================================================
+2026-07-24 11:31:16 | INFO    | root | Summary saved to /Users/namita/College/SEM7/nosql/project/results/all_experiments_summary.csv
+2026-07-24 11:31:16 | INFO    | root | Evaluation report saved to /Users/namita/College/SEM7/nosql/project/results/evaluation_report.md
+2026-07-24 11:31:16 | INFO    | root | 
+Done. All results in: /Users/namita/College/SEM7/nosql/project/results

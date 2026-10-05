@@ -1,0 +1,4 @@
+Model,accuracy,precision_class_0,precision_class_1,precision_class_2,recall_class_0,recall_class_1,recall_class_2,f1_class_0,f1_class_1,f1_class_2,f1_macro,f1_weighted,precision_macro,precision_weighted,recall_macro,recall_weighted,roc_auc_ovr,roc_auc_macro
+no_handling,0.8133,0.8852,0.7188,0.88,0.871,0.8846,0.6111,0.878,0.7931,0.7213,0.7975,0.811,0.828,0.8263,0.7889,0.8133,0.9111,0.9067
+smote,0.8067,0.8814,0.7077,0.8846,0.8387,0.8846,0.6389,0.8595,0.7863,0.7419,0.7959,0.8059,0.8246,0.8219,0.7874,0.8067,0.9159,0.9136
+class_weight,0.82,0.8833,0.7302,0.8889,0.8548,0.8846,0.6667,0.8689,0.8,0.7619,0.8103,0.8193,0.8341,0.8316,0.802,0.82,0.9196,0.9166
